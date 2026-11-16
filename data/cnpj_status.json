@@ -1,13 +1,18 @@
 {
- "inicio": "2026-11-09T16:28:52.069206Z",
- "nomes": 517,
+ "inicio": "2026-11-16T15:54:20.399476Z",
+ "nomes": 510,
  "nextcloud_meses": [
-  "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
- "fonte": "nextcloud: https://arquivos.receitafederal.gov.br 2026-10",
- "casados_unicos": 24,
- "ambiguos": 149,
- "fim": "2026-11-09T17:05:54.532524Z"
+ "fonte": "nextcloud: https://arquivos.receitafederal.gov.br 2026-11",
+ "falhas": [
+  "Empresas0: File is not a zip file",
+  "Empresas5: File is not a zip file",
+  "Empresas6: File is not a zip file"
+ ],
+ "casados_unicos": 57,
+ "ambiguos": 84,
+ "fim": "2026-11-16T16:09:17.310166Z"
 }
