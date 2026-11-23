@@ -1,18 +1,11 @@
 {
- "inicio": "2026-11-16T15:54:20.399476Z",
- "nomes": 510,
- "nextcloud_meses": [
-  "2026-09",
-  "2026-10",
-  "2026-11"
+ "inicio": "2026-11-23T18:17:56.521005Z",
+ "nomes": 484,
+ "nextcloud_erro": "<urlopen error [Errno 104] Connection reset by peer>",
+ "pastas_erro": [
+  "falhou https://arquivos.receitafederal.gov.br/dados/cnpj/dados_abertos_cnpj/",
+  "falhou https://dadosabertos.rfb.gov.br/CNPJ/dados_abertos_cnpj/"
  ],
- "fonte": "nextcloud: https://arquivos.receitafederal.gov.br 2026-11",
- "falhas": [
-  "Empresas0: File is not a zip file",
-  "Empresas5: File is not a zip file",
-  "Empresas6: File is not a zip file"
- ],
- "casados_unicos": 57,
- "ambiguos": 84,
- "fim": "2026-11-16T16:09:17.310166Z"
+ "erro": "não achei a pasta da Receita",
+ "fim": "2026-11-23T18:20:54.520054Z"
 }
