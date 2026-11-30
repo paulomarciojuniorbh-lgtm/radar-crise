@@ -1,11 +1,11 @@
 {
- "inicio": "2026-11-23T18:17:56.521005Z",
- "nomes": 484,
+ "inicio": "2026-11-30T19:22:02.625905Z",
+ "nomes": 510,
  "nextcloud_erro": "<urlopen error [Errno 104] Connection reset by peer>",
  "pastas_erro": [
   "falhou https://arquivos.receitafederal.gov.br/dados/cnpj/dados_abertos_cnpj/",
   "falhou https://dadosabertos.rfb.gov.br/CNPJ/dados_abertos_cnpj/"
  ],
  "erro": "não achei a pasta da Receita",
- "fim": "2026-11-23T18:20:54.520054Z"
+ "fim": "2026-11-30T19:24:58.338476Z"
 }
