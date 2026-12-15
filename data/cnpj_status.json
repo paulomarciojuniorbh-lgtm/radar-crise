@@ -1,13 +1,13 @@
 {
- "inicio": "2026-12-07T19:44:23.745390Z",
- "nomes": 532,
+ "inicio": "2026-12-15T01:56:43.284193Z",
+ "nomes": 489,
  "nextcloud_meses": [
-  "2026-09",
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
- "fonte": "nextcloud: https://arquivos.receitafederal.gov.br 2026-11",
- "casados_unicos": 67,
- "ambiguos": 111,
- "fim": "2026-12-07T20:14:47.213613Z"
+ "fonte": "nextcloud: https://arquivos.receitafederal.gov.br 2026-12",
+ "casados_unicos": 21,
+ "ambiguos": 114,
+ "fim": "2026-12-15T02:36:41.147681Z"
 }
